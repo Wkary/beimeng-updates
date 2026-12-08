@@ -1,31 +1,31 @@
 {
-  "latestVersion": "0.2.2",
+  "latestVersion": "0.2.3",
   "minVersion": "0.1.3",
   "releaseDate": "2026-12-08",
-  "notes": "1. 全站表格列宽重新设计：内容不再被挤压，窗口够宽时自动铺满、减少横向滚动；列宽可拖动调整并自动记住；\n2. 新增系统管理员角色：全系统有且只有一个，可转移给其他用户，转移后原账号降为管理员；\n3. 系统管理员比管理员多出「删除管理员账号」「创建管理员」两项权限；\n4. 新增用户删除功能：管理员可删普通用户，系统管理员还可删管理员；\n5. 老用户升级后，多管理员的库会提示选择一个管理员升为系统管理员；\n6. 修复系统管理员转移时报「服务器内部错误」的问题；\n7. 修复管理员可以无限创建同级管理员、导致权限失控的问题；\n8. 用户列表「管理员」列改为「权限级别」，一眼分清系统管理员 / 管理员 / 普通用户。",
+  "notes": "1. 更新提醒窗口的下载渠道顺序调整为：GitHub / 夸克 / 百度云 / UC，GitHub 优先（不限速）；\n2. 下载渠道排序改为按配置优先级自动排列，今后调整顺序无需更新软件。",
   "downloads": [
     {
-      "name": "百度云",
-      "url": "https://pan.baidu.com/s/16gw4TQOl7e1eoNh9drideg?pwd=52pj",
-      "code": "52pj",
+      "name": "GitHub",
+      "url": "https://github.com/Wkary/beimeng-updates/releases/latest",
+      "code": "",
       "priority": 1
-    },
-    {
-      "name": "UC",
-      "url": "https://drive.uc.cn/s/8d4a202881944",
-      "code": "ekf5",
-      "priority": 2
     },
     {
       "name": "夸克",
       "url": "https://pan.quark.cn/s/48bc6fc12d6e?pwd=PRYK",
       "code": "PRYK",
+      "priority": 2
+    },
+    {
+      "name": "百度云",
+      "url": "https://pan.baidu.com/s/16gw4TQOl7e1eoNh9drideg?pwd=52pj",
+      "code": "52pj",
       "priority": 3
     },
     {
-      "name": "GitHub",
-      "url": "https://github.com/Wkary/beimeng-updates/releases/latest",
-      "code": "",
+      "name": "UC",
+      "url": "https://drive.uc.cn/s/8d4a202881944",
+      "code": "ekf5",
       "priority": 4
     }
   ]
